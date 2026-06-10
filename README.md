@@ -1,5 +1,8 @@
-Manufacturing OEE & SPC Dashboard
-Features
+
+# Manufacturing OEE & SPC Dashboard
+
+## FEATURES
+
 OEE Calculation
 Availability / Performance / Quality Metrics
 SPC Control Charts
@@ -10,10 +13,12 @@ Production Trend Analysis
 Interactive Filters
 Excel Report Export
 Automated KPI Alerts
-Technologies
+
+## Technologies
 Python
 Pandas
 NumPy
 Plotly
 Streamlit
 OpenPyXL
+
